@@ -1,23 +1,17 @@
-# Hardik
+# Hi, I'm Hardik
 
-I build ML experiment tools and systems projects.
+I build practical software across **machine learning, databases, and systems**. My current focus is understanding how retrieval and tool-using agents can turn saved evidence into useful answers.
 
-## One RISC-V instruction
+## Selected projects
 
-[![The instruction addi s1, zero, 5 assembles to 0x00500493. The first trace row has x9 equal to 5 and the program counter at 4.](assets/riscv-instruction.png)](https://github.com/hardik17906/CO-Project#run-a-small-example)
-
-My team’s [assembler and simulator](https://github.com/hardik17906/CO-Project) turn assembly into machine code and record state after each instruction. [Run this example](https://github.com/hardik17906/CO-Project#run-a-small-example).
-
-## Twelve fine-tuning steps
-
-[![Recorded training loss for LoRA, DoRA, and PiSSA over twelve optimizer steps on SmolLM2-135M.](assets/adapter-training.png)](https://github.com/hardik17906/lowrank-lab/tree/main/benchmarks/sms-pilot-2026-10-28)
-
-[lowrank-lab](https://github.com/hardik17906/lowrank-lab) implements all three adapters from scratch in PyTorch. The [pilot records](https://github.com/hardik17906/lowrank-lab/tree/main/benchmarks/sms-pilot-2026-10-28) include per-step losses, held-out scores, and reproducible configs.
-
-## More to try
-
-| Project | Where to start |
+| Project | What I built |
 | --- | --- |
-| [ML Experiment Detective](https://github.com/hardik17906/ml-experiment-detective) | [Compare two Fashion-MNIST runs](https://github.com/hardik17906/ml-experiment-detective#try-these-workflows) using saved plots and experiment records. |
-| [BeatSync](https://github.com/hardik17906/beatsync-dbms) | [See what happens when two votes arrive at once](https://github.com/hardik17906/beatsync-dbms#database-concepts-demonstrated), with and without MySQL row locks. |
-| [Operating Systems Projects](https://github.com/hardik17906/OS_SYSTEM) | [Explore the shell, scheduler, and threading exercises](https://github.com/hardik17906/OS_SYSTEM#components). |
+| [ML Experiment Detective](https://github.com/hardik17906/ml-experiment-detective) | A local Fashion-MNIST experiment workspace with semantic retrieval, grounded answers, Ollama tools, and a Streamlit interface. |
+| [BeatSync DBMS](https://github.com/hardik17906/beatsync-dbms) | A Flask, MySQL, and React music queue app with transaction and concurrency demonstrations. |
+| [University ERP System](https://github.com/hardik17906/AP_ERP_SYSTEM) | A team-built Java Swing application for student, instructor, and administrator workflows across two MySQL databases. |
+
+I have also worked on a [RISC-V assembler and simulator](https://github.com/hardik17906/CO-Project) and [operating systems coursework](https://github.com/hardik17906/OS_SYSTEM) with teammates. Those repositories credit the collaborators in their READMEs and Git history.
+
+**Tools and languages I use:** Python, PyTorch, Flask, SQL/MySQL, TypeScript/React, Java, C/C++, Git, and local LLM tooling.
+
+You can explore the repositories above for the code, setup steps, and project context.
