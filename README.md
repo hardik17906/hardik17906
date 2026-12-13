@@ -1,17 +1,33 @@
 # Hi, I'm Hardik
 
-I build practical software across **machine learning, databases, and systems**. My current focus is understanding how retrieval and tool-using agents can turn saved evidence into useful answers.
+I build machine learning experiments and the software to run, inspect, and reproduce them. I also work on databases and systems projects.
 
-## Selected projects
+**Current focus**  
+ How much can we shrink a gradient sketch before training data attribution becomes unreliable?
 
-| Project | What I built |
+## Featured projects
+
+| Project | What you can explore |
 | --- | --- |
-| [ML Experiment Detective](https://github.com/hardik17906/ml-experiment-detective) | A local Fashion-MNIST experiment workspace with semantic retrieval, grounded answers, Ollama tools, and a Streamlit interface. |
-| [BeatSync DBMS](https://github.com/hardik17906/beatsync-dbms) | A Flask, MySQL, and React music queue app with transaction and concurrency demonstrations. |
-| [University ERP System](https://github.com/hardik17906/AP_ERP_SYSTEM) | A team-built Java Swing application for student, instructor, and administrator workflows across two MySQL databases. |
+| **[lowrank-lab](https://github.com/hardik17906/lowrank-lab)** | LoRA, DoRA, and PiSSA implemented from scratch in PyTorch. Includes tests for initialization, gradient flow, adapter merging, and checkpoint resume. |
+| **[ML Experiment Detective](https://github.com/hardik17906/ml-experiment-detective)** | A local Streamlit app that retrieves evidence from saved Fashion-MNIST runs and helps investigate unexpected results using Ollama. |
+| **[BeatSync DBMS](https://github.com/hardik17906/beatsync-dbms)** | A collaborative music queue with side-by-side demonstrations of how MySQL row locks affect concurrent votes and room joins. |
 
-I have also worked on a [RISC-V assembler and simulator](https://github.com/hardik17906/CO-Project) and [operating systems coursework](https://github.com/hardik17906/OS_SYSTEM) with teammates. Those repositories credit the collaborators in their READMEs and Git history.
+## Benchmark spotlight
 
-**Tools and languages I use:** Python, PyTorch, Flask, SQL/MySQL, TypeScript/React, Java, C/C++, Git, and local LLM tooling.
+**32 recorded runs · 3 adapter methods · 1 consumer GPU**
 
-You can explore the repositories above for the code, setup steps, and project context.
+In a short-budget SmolLM2 pilot, LoRA trained **460,800 parameters** and peaked at **799 MiB** of GPU memory. Full fine-tuning trained **134.5 million parameters** and peaked at **2,671 MiB**.
+
+<details>
+<summary>Measurement context</summary>
+
+Both runs used SmolLM2-135M on a GTX 1650 Ti with the same 12-step training budget. The pilot also measured classification quality. The memory and parameter counts describe resource use for that setup.
+
+[Benchmark snapshot](https://github.com/hardik17906/lowrank-lab/tree/main/benchmarks/sms-pilot-2026-10-28) · [Reproduction guide](https://github.com/hardik17906/lowrank-lab/blob/main/reports/REPRODUCTION_GUIDE.md)
+
+</details>
+
+## Systems and coursework
+
+Team projects include a [RISC-V assembler and simulator](https://github.com/hardik17906/CO-Project), a [Java/MySQL university ERP](https://github.com/hardik17906/AP_ERP_SYSTEM), and [operating systems coursework](https://github.com/hardik17906/OS_SYSTEM).
