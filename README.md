@@ -11,7 +11,7 @@ I build machine learning experiments and the software to run, inspect, and repro
 | --- | --- |
 | **[lowrank-lab](https://github.com/hardik17906/lowrank-lab)** | LoRA, DoRA, and PiSSA implemented from scratch in PyTorch. Includes tests for initialization, gradient flow, adapter merging, and checkpoint resume. |
 | **[ML Experiment Detective](https://github.com/hardik17906/ml-experiment-detective)** | A local Streamlit app that retrieves evidence from saved Fashion-MNIST runs and helps investigate unexpected results using Ollama. |
-| **[BeatSync DBMS](https://github.com/hardik17906/beatsync-dbms)** | A collaborative music queue with side-by-side demonstrations of how MySQL row locks affect concurrent votes and room joins. |
+| **[RISC-V Assembler and Simulator](https://github.com/hardik17906/CO-Project)** | A team-built Python assembler and simulator for a subset of 32-bit RISC-V, with machine-code fixtures and execution traces. |
 
 ## Benchmark spotlight
 
@@ -30,4 +30,5 @@ Both runs used SmolLM2-135M on a GTX 1650 Ti with the same 12-step training budg
 
 ## Systems and coursework
 
-Team projects include a [RISC-V assembler and simulator](https://github.com/hardik17906/CO-Project), a [Java/MySQL university ERP](https://github.com/hardik17906/AP_ERP_SYSTEM), and [operating systems coursework](https://github.com/hardik17906/OS_SYSTEM).
+- [BeatSync DBMS](https://github.com/hardik17906/beatsync-dbms) demonstrates MySQL row locking in a collaborative music queue.
+- Team projects include a [Java/MySQL university ERP](https://github.com/hardik17906/AP_ERP_SYSTEM) and [operating systems coursework](https://github.com/hardik17906/OS_SYSTEM).
