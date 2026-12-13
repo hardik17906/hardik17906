@@ -1,48 +1,22 @@
-![Hardik · Machine learning and systems](assets/profile-header.png)
+# Hardik
 
-I build machine learning experiments and the software to run, inspect, and reproduce them.
+I study **Computer Science and Applied Mathematics at IIIT Delhi**. [LinkedIn](https://www.linkedin.com/in/hardik-kukreja-15986236a/)
 
-[Featured work](#featured-work) · [Benchmark](#benchmark) · [Toolkit](#toolkit)
+## Keeping drones on mission
 
-> **Current question**  
-> How small can a gradient sketch get before training data attribution stops being reliable?
+I'm working on a ROS 2 system that pairs drones with ground robots for recharging during a monitoring mission. I modeled the allocation as a constrained matching problem and implemented the scheduler in C++ using Lagrangian relaxation.
 
-## Featured work
+> In our benchmark, the schedulers ran about **7× faster** than the integer-programming baseline and found solutions within **15%** of its objective value.
 
-### [lowrank-lab](https://github.com/hardik17906/lowrank-lab)
-LoRA, DoRA, and PiSSA implemented from scratch in PyTorch. Includes adapter merging, checkpoint resume, and numerical validation.
+## Selected projects
 
-[Source](https://github.com/hardik17906/lowrank-lab) · [Benchmark records](https://github.com/hardik17906/lowrank-lab/tree/main/benchmarks/sms-pilot-2026-10-28) · [Reproduce](https://github.com/hardik17906/lowrank-lab/blob/main/reports/REPRODUCTION_GUIDE.md)
+- **[BeatSync](https://github.com/hardik17906/beatsync-dbms)** · My team built a collaborative music queue. The simulator shows what happens when votes and room joins hit MySQL at the same time, and how row locks affect the outcome.
+- **[Operating Systems Projects](https://github.com/hardik17906/OS_SYSTEM)** · A Unix-style shell in C with pipes and signals, plus a round-robin scheduler with a configurable time quantum.
+- **[University ERP](https://github.com/hardik17906/AP_ERP_SYSTEM)** · A team-built Java Swing application with separate MySQL databases for authentication and academic records.
+- **[lowrank-lab](https://github.com/hardik17906/lowrank-lab)** · PyTorch implementations of LoRA, DoRA, and PiSSA, with recorded fine-tuning runs and instructions to reproduce them.
 
-### [ML Experiment Detective](https://github.com/hardik17906/ml-experiment-detective)
-A local Streamlit app for investigating saved Fashion-MNIST runs. It compares training curves, retrieves experiment evidence, and records follow-up investigations.
+## Competitive programming
 
-[Explore the app and workflows](https://github.com/hardik17906/ml-experiment-detective#try-these-workflows)
-
-### [RISC-V Assembler and Simulator](https://github.com/hardik17906/CO-Project)
-A team-built Python toolchain for a subset of 32-bit RISC-V. It translates assembly into machine code and produces register and memory traces as programs run.
-
-[Step through an example](https://github.com/hardik17906/CO-Project#run-a-small-example)
-
-## Benchmark
-
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/benchmark.png">
-  <img src="assets/benchmark.gif" alt="Measured peak GPU memory. LoRA 799 MiB, PiSSA 801 MiB, DoRA 1,003 MiB, full fine-tuning 2,671 MiB.">
-</picture>
-
-Measured in separate processes on a GTX 1650 Ti. All four runs used SmolLM2-135M and the same 12-step budget. The benchmark records include held-out classification results alongside memory. [Open the pilot results](https://github.com/hardik17906/lowrank-lab#results-a-short-budget-sms-pilot)
-
-## Toolkit
-
-**ML experiments** · Python, PyTorch, NumPy, SciPy  
-**Local AI tooling** · Streamlit, Ollama  
-**Applications and data** · Flask, MySQL, React, TypeScript
-
-<details>
-<summary>More systems projects</summary>
-
-- [BeatSync DBMS](https://github.com/hardik17906/beatsync-dbms) demonstrates MySQL row locking in a collaborative music queue.
-- Team work includes a [Java/MySQL university ERP](https://github.com/hardik17906/AP_ERP_SYSTEM) and [operating systems coursework](https://github.com/hardik17906/OS_SYSTEM).
-
-</details>
+- **[LeetCode](https://leetcode.com/u/hardik1709/)** · 1,850 peak rating and 450+ problems solved
+- **Codeforces** · 1,423 peak rating (Specialist)
+- **Meta Hacker Cup 2025** · Advanced to Round 2
