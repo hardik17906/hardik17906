@@ -1,22 +1,23 @@
 # Hardik
 
-I study **Computer Science and Applied Mathematics at IIIT Delhi**. [LinkedIn](https://www.linkedin.com/in/hardik-kukreja-15986236a/)
+I build ML experiment tools and systems projects.
 
-## Keeping drones on mission
+## One RISC-V instruction
 
-I'm working on a ROS 2 system that pairs drones with ground robots for recharging during a monitoring mission. I modeled the allocation as a constrained matching problem and implemented the scheduler in C++ using Lagrangian relaxation.
+[![The instruction addi s1, zero, 5 assembles to 0x00500493. The first trace row has x9 equal to 5 and the program counter at 4.](assets/riscv-instruction.png)](https://github.com/hardik17906/CO-Project#run-a-small-example)
 
-> In our benchmark, the schedulers ran about **7× faster** than the integer-programming baseline and found solutions within **15%** of its objective value.
+My team’s [assembler and simulator](https://github.com/hardik17906/CO-Project) turn assembly into machine code and record state after each instruction. [Run this example](https://github.com/hardik17906/CO-Project#run-a-small-example).
 
-## Selected projects
+## Twelve fine-tuning steps
 
-- **[BeatSync](https://github.com/hardik17906/beatsync-dbms)** · My team built a collaborative music queue. The simulator shows what happens when votes and room joins hit MySQL at the same time, and how row locks affect the outcome.
-- **[Operating Systems Projects](https://github.com/hardik17906/OS_SYSTEM)** · A Unix-style shell in C with pipes and signals, plus a round-robin scheduler with a configurable time quantum.
-- **[University ERP](https://github.com/hardik17906/AP_ERP_SYSTEM)** · A team-built Java Swing application with separate MySQL databases for authentication and academic records.
-- **[lowrank-lab](https://github.com/hardik17906/lowrank-lab)** · PyTorch implementations of LoRA, DoRA, and PiSSA, with recorded fine-tuning runs and instructions to reproduce them.
+[![Recorded training loss for LoRA, DoRA, and PiSSA over twelve optimizer steps on SmolLM2-135M.](assets/adapter-training.png)](https://github.com/hardik17906/lowrank-lab/tree/main/benchmarks/sms-pilot-2026-10-28)
 
-## Competitive programming
+[lowrank-lab](https://github.com/hardik17906/lowrank-lab) implements all three adapters from scratch in PyTorch. The [pilot records](https://github.com/hardik17906/lowrank-lab/tree/main/benchmarks/sms-pilot-2026-10-28) include per-step losses, held-out scores, and reproducible configs.
 
-- **[LeetCode](https://leetcode.com/u/hardik1709/)** · 1,850 peak rating and 450+ problems solved
-- **Codeforces** · 1,423 peak rating (Specialist)
-- **Meta Hacker Cup 2025** · Advanced to Round 2
+## More to try
+
+| Project | Where to start |
+| --- | --- |
+| [ML Experiment Detective](https://github.com/hardik17906/ml-experiment-detective) | [Compare two Fashion-MNIST runs](https://github.com/hardik17906/ml-experiment-detective#try-these-workflows) using saved plots and experiment records. |
+| [BeatSync](https://github.com/hardik17906/beatsync-dbms) | [See what happens when two votes arrive at once](https://github.com/hardik17906/beatsync-dbms#database-concepts-demonstrated), with and without MySQL row locks. |
+| [Operating Systems Projects](https://github.com/hardik17906/OS_SYSTEM) | [Explore the shell, scheduler, and threading exercises](https://github.com/hardik17906/OS_SYSTEM#components). |
